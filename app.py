@@ -10,8 +10,10 @@ import streamlit as st
 # Provider: API-Football (API-Sports), REST API v3
 # Keep your API key secret: set API_FOOTBALL_KEY as an environment variable.
 
-API_BASE = "https://v3.football.api-sports.io
-os.getenv("API_FOOTBALL_KEY
+
+API_BASE = "https://v3.football.api-sports.io"
+API_KEY = os.getenv("API_FOOTBALL_KEY", "")
+
           
 TOP_LEAGUES = {
     39: "Premier League",
